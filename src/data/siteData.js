@@ -122,8 +122,30 @@ export const projects = [
     featured: true,
   },
   {
-    id: 'expense-tracker',
+    id: 'dd-cinema',
     number: '02',
+    title: 'DD Cinema: Movie Seat Booking',
+    category: 'Full-Stack Project / Live Event',
+    description:
+      'A mobile-first seat-booking web app built for a community movie screening. Visitors pick seats on a theatre-style seat map and book them for free, while an admin panel lets the organizer monitor and cancel bookings. All bookings are stored in MongoDB.',
+    technologies: ['React.js', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose'],
+    features: [
+      'Theatre-style seat map with row and seat labels',
+      'Temporary seat hold to prevent double-booking',
+      'One mobile number per active booking',
+      'Booking ID and downloadable ticket',
+      'Admin dashboard with search and sorting',
+      'Cancel booking to free up seats',
+      'Mobile-first responsive design',
+    ],
+    image: '/images/movie-booking.png',
+    github: 'https://github.com/Suhanisg/Movie-booking',
+    demo: 'https://movie-booking-taupe.vercel.app/',
+    featured: true,
+  },
+  {
+    id: 'expense-tracker',
+    number: '03',
     title: 'Expense Tracker',
     category: 'Full-Stack Project',
     description:
@@ -145,7 +167,7 @@ export const projects = [
   },
   {
     id: 'elearning',
-    number: '03',
+    number: '04',
     title: 'E-Learning Website',
     category: 'Full-Stack Project',
     description:
@@ -167,7 +189,7 @@ export const projects = [
   },
   {
     id: 'leadbug',
-    number: '04',
+    number: '05',
     title: 'Leadbug / OMT',
     category: 'Real-world Internship Project',
     description:
@@ -190,7 +212,7 @@ export const projects = [
   },
   {
     id: 'stock-prediction',
-    number: '05',
+    number: '06',
     title: 'Stock Price Prediction Tool',
     category: 'Machine Learning Project',
     description:
